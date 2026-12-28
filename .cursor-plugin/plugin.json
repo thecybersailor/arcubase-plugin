@@ -1,0 +1,12 @@
+{
+  "name": "arcubase",
+  "displayName": "Arcubase",
+  "version": "0.1.0",
+  "description": "Build TypeScript backends with Arcubase: read SDK docs, inspect local data, and run functions.",
+  "author": { "name": "Arcubase" },
+  "homepage": "https://www.arcubase.cn",
+  "license": "MIT",
+  "keywords": ["arcubase"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/"
+}
