@@ -14,6 +14,18 @@ git clone https://github.com/thecybersailor/arcubase-plugin.git ~/.cursor/plugin
 
 Then open your project and ask the agent to build something with Arcubase.
 
+## WorkBuddy
+
+The repository is also a WorkBuddy plugin package. `.workbuddy-plugin/plugin.json` declares the same skill and the Arcubase developer MCP connector, and `ai.workbuddy/assets/icon.svg` is the plugin icon. `mcp.json` and `skills/arcubase/SKILL.md` are shared with the other agents.
+
+To install it locally, clone it into the WorkBuddy local plugin marketplace and keep the directory name `arcubase-plugin`, because WorkBuddy requires the plugin name to match its directory:
+
+```sh
+git clone https://github.com/thecybersailor/arcubase-plugin.git ~/.workbuddy/plugins/marketplaces/workbuddy-plugins-local/arcubase-plugin
+```
+
+Then ask WorkBuddy to register the local plugin, or install it from the plugin market once it is published.
+
 ## Requirements
 
 - Node.js 22.16 or later in the 22.x line, or Node.js 24 or later. `npx` must be available on `PATH`.

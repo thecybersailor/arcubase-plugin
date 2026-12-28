@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arcubase-plugin",
+  "version": "1.0.0",
+  "description": "Build TypeScript backends with Arcubase: read SDK docs, inspect local data, and run functions.",
+  "author": { "name": "Arcubase" },
+  "homepage": "https://www.arcubase.cn",
+  "repository": "https://github.com/thecybersailor/arcubase-plugin",
+  "license": "MIT",
+  "keywords": ["arcubase"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": { "zh": "Arcubase", "en": "Arcubase" },
+        "description": {
+          "zh": "用 Arcubase 构建 TypeScript 后端：读取 SDK 文档、检查本地数据、运行函数。",
+          "en": "Build TypeScript backends with Arcubase: read SDK docs, inspect local data, and run functions."
+        }
+      },
+      "connectors": [
+        {
+          "id": "arcubase-plugin.arcubase",
+          "name": "arcubase",
+          "displayName": { "zh": "Arcubase 开发者 MCP", "en": "Arcubase developer MCP" },
+          "description": {
+            "zh": "读取 SDK 文档，查看表与数据，运行函数，查看日志。",
+            "en": "Read SDK docs, inspect tables and data, run functions, and read logs."
+          },
+          "provider": "arcubase"
+        }
+      ]
+    }
+  }
+}
